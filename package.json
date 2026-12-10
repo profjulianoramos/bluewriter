@@ -1,0 +1,83 @@
+{
+  "name": "blue-eyes-writer",
+  "version": "1.6.0",
+  "description": "Editor de Markdown profissional com interface Ribbon inspirado no Office.",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx server.ts",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "tsc --noEmit",
+    "start": "node server.ts",
+    "build:linux": "npm install && vite build && electron-builder --linux AppImage"
+  },
+  "author": "Blue Eyes Team",
+  "license": "MIT",
+  "dependencies": {
+    "@google/genai": "^1.41.0",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.11",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^2.5.1",
+    "lucide-react": "^0.564.0",
+    "marked": "^15.0.0",
+    "prismjs": "^1.29.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-markdown": "^9.0.1",
+    "remark-gfm": "^4.0.0",
+    "tsx": "^4.23.15",
+    "turndown": "^7.2.0",
+    "turndown-plugin-gfm": "^1.0.2"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@types/turndown": "^5.0.4",
+    "@types/prismjs": "^1.26.4",
+    "@vitejs/plugin-react": "^4.3.1",
+    "autoprefixer": "^10.4.19",
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^3.4.4",
+    "typescript": "^5.2.2",
+    "vite": "^5.3.1"
+  },
+  "build": {
+    "appId": "com.blueeyes.writer",
+    "productName": "Blue Eyes Writer",
+    "copyright": "Copyright © 2025 Blue Eyes Team",
+    "directories": {
+      "output": "release",
+      "buildResources": "."
+    },
+    "icon": "icon.png",
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "category": "Office",
+      "executableName": "blue-eyes-writer",
+      "icon": "icon.png",
+      "synopsis": "Editor Markdown Profissional",
+      "desktop": {
+        "Name": "Blue Eyes Writer",
+        "Comment": "Escreva com elegância e produtividade",
+        "Categories": "Office;TextEditor;",
+        "Icon": "icon"
+      }
+    },
+    "files": [
+      "dist/**/*",
+      "main.js",
+      "preload.cjs",
+      "package.json",
+      "icon.png"
+    ],
+    "asar": true
+  }
+}

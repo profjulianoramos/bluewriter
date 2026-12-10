@@ -1,0 +1,10 @@
+{
+  "name": "BETA Blue Eyes Writer",
+  "description": "A professional Markdown editor with a Microsoft Office-inspired Ribbon UI. Supports opening .txt/.md files and exporting to .md, .odt, and .pdf.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
